@@ -6,7 +6,6 @@ Graph Neural Networks · Recommendation Systems · Computer Vision · AI Chatbot
 
 [![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:chimeddorj201@gmail.com)
 [![Naver](https://img.shields.io/badge/Naver-03C75A?style=flat-square&logo=naver&logoColor=white)](mailto:chimeddorj@naver.com)
-[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com/channel/UCp6k7NFx91ccB0ahUCpq3xw)
 
 ---
 
